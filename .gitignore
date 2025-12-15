@@ -1,0 +1,18 @@
+# dependencias
+node_modules
+
+# next build
+.next
+out
+
+# variables de entorno
+.env
+.env.local
+.env.production
+
+# logs
+npm-debug.log*
+pnpm-debug.log*
+
+# sistema
+.DS_Store
